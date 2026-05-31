@@ -1,0 +1,16 @@
+Hello, Prathmesh!
+Username: perserix
+Date: Mon Jun  1 01:43:20 AM IST 2026
+Current shell: /bin/bash
+Current directory: /home/perserix/learn_linux/task1
+Name length: 9
+Long name
+------------------
+Special Welcome, Alien! Your name starts with A.
+Username: perserix
+Date: Mon Jun  1 01:43:29 AM IST 2026
+Current shell: /bin/bash
+Current directory: /home/perserix/learn_linux/task1
+Name length: 5
+Short name
+------------------
