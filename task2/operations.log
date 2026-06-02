@@ -1,0 +1,10 @@
+Files in the directory: 4
+Directories in the directory: 3
+Largest file: file2.txt (386 bytes)
+Backing up files...
+Created backup: ./shell_lab/file1.txt.bak
+Created backup: ./shell_lab/file2.txt.bak
+Created backup: ./shell_lab/notes.txt.bak
+Created backup: ./shell_lab/report.log.bak
+Files have been backed up with .bak extension.
+---------------------
