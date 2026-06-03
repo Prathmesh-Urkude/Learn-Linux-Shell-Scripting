@@ -1,4 +1,4 @@
-Linux Learning Task 1: System Information Dashboard
+System Information Dashboard
 
 ## Objective
 
