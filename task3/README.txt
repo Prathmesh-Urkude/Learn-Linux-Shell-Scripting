@@ -67,11 +67,11 @@ Marks < 40  : Fail
 
 2. Make the script executable:
 
-   chmod +x student_manager.sh
+   chmod +x solution.sh
 
 3. Run the script:
 
-   ./student_manager.sh
+   ./solution.sh
 
 ## Menu Options
 
